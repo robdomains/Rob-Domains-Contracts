@@ -15,6 +15,10 @@ Official smart contract for Rob platform deployed on Robinhood Chain.
 | Form Factory | `0x99f7602554DDD64eBfFBF43a77D62E7edD38E049` |
 | BadgeRegistry | `0xCbF38df9f44421fFFB6A8DBCD4BC2e52b2CfbFcA` |
 | RobBuilderRegistry | `0x63cF11F139889ec59ba25Bd76D53DF22e8b91B4e` |
+| BuilderProfile | `0x163e7b4b14cd71ba6f630f72489c509304b1422c` |
+| JobBoard | `0xa686834ED09155234E2988D267d3104b136aBB0a` |
+| Application | `0xb1045910CDa68b8947Ed00FB909212671950e4bD` |
+| JobEscrow | `0x1f3cc27a9c0053ae634862ac964adc6b197f8874` |
 
 
 ## Network
