@@ -13,9 +13,10 @@ Official smart contract for Rob platform deployed on Robinhood Chain.
 | Collection Factory | `0xd6946F6CF5E47575762222aF116178EaFD514760` |
 | Token Factory | `0x944d11c4A9f713CFc99Bdac47F59c58D05052368` |
 | Form Factory | `0x99f7602554DDD64eBfFBF43a77D62E7edD38E049` |
-| BadgeRegistry | `0xCbF38df9f44421fFFB6A8DBCD4BC2e52b2CfbFcA` |
-| RobBuilderRegistry | `0x63cF11F139889ec59ba25Bd76D53DF22e8b91B4e` |
-| BuilderProfile | `0x163e7b4b14cd71ba6f630f72489c509304b1422c` |
+| Badge Registry | `0xCbF38df9f44421fFFB6A8DBCD4BC2e52b2CfbFcA` |
+| Badges Marketplace | `0x44C37674d988Ff3F37042A9fECcb3e114a154DA4` |
+| RobBuilder Registry | `0x63cF11F139889ec59ba25Bd76D53DF22e8b91B4e` |
+| Builder Profile | `0x163e7b4b14cd71ba6f630f72489c509304b1422c` |
 | JobBoard | `0xa686834ED09155234E2988D267d3104b136aBB0a` |
 | Application | `0xb1045910CDa68b8947Ed00FB909212671950e4bD` |
 | JobEscrow | `0x1f3cc27a9c0053ae634862ac964adc6b197f8874` |
